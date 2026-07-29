@@ -158,7 +158,7 @@ export default function AppPage() {
     return (
       <main className="flex-1 flex items-center justify-center p-6">
         <div className="w-full max-w-sm space-y-4">
-          <h1 className="text-xl font-bold text-center">중개글</h1>
+          <h1 className="text-xl font-bold text-center">매물글</h1>
           <p className="text-sm text-gray-500 text-center">
             발급받은 접속 코드를 입력해주세요.
           </p>
@@ -187,7 +187,7 @@ export default function AppPage() {
   return (
     <main className="flex-1 max-w-3xl w-full mx-auto p-4 sm:p-6 space-y-6">
       <header className="flex items-center justify-between">
-        <h1 className="text-lg font-bold">중개글</h1>
+        <h1 className="text-lg font-bold">매물글</h1>
         <div className="flex rounded-lg border border-gray-200 overflow-hidden text-sm">
           <button
             onClick={() => setTab("complex")}
