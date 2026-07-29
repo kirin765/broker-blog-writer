@@ -126,11 +126,32 @@ export default function Home() {
         <ApplyForm />
       </section>
 
-      <footer className="border-t py-8 text-center text-xs text-gray-400 space-y-1 px-6">
+      {/* 환불 규정 */}
+      <section className="max-w-2xl mx-auto px-6 pb-12">
+        <div className="rounded-xl border border-gray-200 p-5 text-sm text-gray-600 space-y-2">
+          <p className="font-semibold text-gray-800">환불 규정</p>
+          <ul className="space-y-1 list-disc pl-5">
+            <li>입금 후 접속 코드를 받기 전이면 전액 환불해드립니다.</li>
+            <li>코드를 받은 날부터 7일 안에 글을 한 번도 생성하지 않았으면 전액 환불해드립니다.</li>
+            <li>그 외에는 이용 기간을 일 단위로 계산해 남은 기간만큼 환불해드립니다.</li>
+            <li>
+              환불 요청은 문자(010-8555-8219) 또는 이메일(kwan765@naver.com)로 해주세요. 확인 후
+              영업일 3일 안에 처리합니다.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <footer className="border-t py-8 text-center text-xs text-gray-400 space-y-2 px-6">
         <p>
           이 서비스는 글 작성 도구이며, 중개대상물 표시·광고의 주체는 개업공인중개사 본인입니다.
         </p>
         <p>발행 전 내용과 명시사항을 확인해주세요. 이미 이용 중이시면 <a href="/app" className="underline">여기서 시작</a>하세요.</p>
+        <div className="pt-2 border-t border-gray-100 max-w-2xl mx-auto space-y-0.5">
+          <p>상호: 온누리문방구 · 대표: 김기완 · 사업자등록번호: 892-02-03657</p>
+          <p>통신판매업신고: 제2025-경기광명-0525호 · 주소: 경기도 광명시 소하로56 302동 902호</p>
+          <p>연락처: 010-8555-8219 · 이메일: kwan765@naver.com</p>
+        </div>
       </footer>
     </main>
   );

@@ -14,6 +14,8 @@
 - `/api/generate` OpenRouter(claude-sonnet-5) 호출. 입력에 없는 숫자 검사(1회 재시도),
   매물 글은 명시사항 블록을 코드가 생성해 부착
 - 접속 코드: env `ACCESS_CODES` (콤마 구분). 로컬 사본 `tmp/access-codes.txt`
+  - `DEV-TEST-01`은 로컬 `.env.local` 전용 — 프로덕션·프리뷰 env에 넣지 말 것
+  - `JG-29A4FF`는 내부 스모크 테스트 전용 — 고객 발급 금지
 - 코드당 하루 30건 소프트 캡 (`lib/access.ts`)
 
 ## 로컬 실행
@@ -35,8 +37,10 @@ env -u VERCEL_ORG_ID vercel deploy --prod
 CDP Chrome(:9222) 필요. 랜딩→코드 게이트→실제 글 생성→복사→매물 필수항목 검증까지 돈다.
 
 ```
-PREVIEW_URL=https://broker-blog-writer.vercel.app node scripts/smoke-test.mjs
+PREVIEW_URL=https://broker-blog-writer.vercel.app SMOKE_CODE=JG-29A4FF node scripts/smoke-test.mjs
 ```
+
+프로덕션에는 `DEV-TEST-01`이 없으므로 `SMOKE_CODE`를 반드시 넘겨야 한다.
 
 ## 운영 (수동)
 

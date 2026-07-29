@@ -1,9 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
 
 export async function POST(req: NextRequest) {
-  const { name, phone, office, memo } = await req.json();
+  const { name, phone, office, memo, consent } = await req.json();
   if (!name?.trim() || !phone?.trim()) {
     return NextResponse.json({ error: "이름과 연락처를 입력해주세요." }, { status: 400 });
+  }
+  if (consent !== true) {
+    return NextResponse.json(
+      { error: "개인정보 수집·이용에 동의해주세요." },
+      { status: 400 }
+    );
   }
 
   const token = process.env.TELEGRAM_BOT_TOKEN;
