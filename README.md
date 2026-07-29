@@ -3,7 +3,7 @@
 공인중개사가 단지·매물 정보를 넣으면 네이버 블로그용 글이 나오는 도구.
 발행은 중개사가 직접 한다(공인중개사법 제18조의2 제3항 — 대행 금지 구조).
 
-- 프로덕션: https://broker-blog-writer.vercel.app (커스텀 도메인 maemulgeul.kr 연결 예정 — Vercel에 선등록됨, 국내 등록기관 구매 + Cloudflare DNS 대기)
+- 프로덕션: https://maemulgeul.kr (www 포함. 가비아 등록 + Cloudflare DNS + Vercel. broker-blog-writer.vercel.app도 유지)
 - 설계서: brain repo `reports/broker-blog-writer-design-2026-07-30.md`
 - 원장: brain repo `wiki/projects.md` 중개사 블로그 작성기 베팅 (게이트 09-02)
 
